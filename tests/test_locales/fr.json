@@ -1,0 +1,6 @@
+{
+  "welcome": "Bienvenue sur Zed, {user_name}!",
+  "items_count": "Vous avez %d tâches en attente",
+  "save_button": "Enregistrer les modifications",
+  "cancel_button": "Annuler"
+}

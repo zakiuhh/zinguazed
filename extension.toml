@@ -1,0 +1,27 @@
+﻿id = "zinguazed"
+name = "ZinguaZed"
+version = "0.1.0"
+schema_version = 1
+authors = ["Zaki <zakiulhassan105@gmail.com>"]
+description = "Automated Multi-Language Translator & Localization Linter for the Zed editor"
+repository = "https://github.com/zakiuhh/zinguazed"
+
+[slash_commands.zingua]
+description = "Audit workspace localization files and report missing translation keys"
+requires_argument = false
+
+[slash_commands."zingua-audit"]
+description = "Scan locales/ directory for missing keys, untranslated strings, and coverage percentage"
+requires_argument = false
+
+[slash_commands."zingua-translate"]
+description = "Translate a text string or key into a target language preserving template placeholders"
+requires_argument = true
+
+[slash_commands."zingua-sync"]
+description = "Sync missing keys from base language (e.g. en) to all target locale files"
+requires_argument = false
+
+[slash_commands."zingua-lint"]
+description = "Validate placeholder syntax integrity ({name}, %s, {{count}}) across all locale files"
+requires_argument = false

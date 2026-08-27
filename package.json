@@ -1,0 +1,16 @@
+{
+  "name": "zinguazed",
+  "version": "0.1.0",
+  "description": "Automated Multi-Language Translator & Localization Linter for Zed",
+  "main": "engine.js",
+  "type": "module",
+  "bin": {
+    "zinguazed": "./bin/zinguazed.js"
+  },
+  "scripts": {
+    "test": "node tests/test_zinguazed.js"
+  },
+  "keywords": ["zed", "i18n", "localization", "translation", "linter", "json"],
+  "author": "Zaki",
+  "license": "MIT"
+}

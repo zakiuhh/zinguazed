@@ -1,0 +1,17 @@
+﻿[package]
+name = "zinguazed"
+version = "0.1.0"
+edition = "2021"
+authors = ["Zaki <zakiulhassan105@gmail.com>"]
+description = "Automated Multi-Language Translator & Localization Linter for Zed"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/zakiuhh/zinguazed"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

@@ -1,0 +1,6 @@
+{
+  "welcome": "Bienvenido a Zed, {userName}!",
+  "save_button": "Guardar Cambios",
+  "items_count": "[UNTRANSLATED] You have %d pending tasks",
+  "cancel_button": "[UNTRANSLATED] Cancel"
+}
