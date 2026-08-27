@@ -6,7 +6,7 @@ use zed_extension_api::{
 pub fn handle_slash_command(
     command: SlashCommand,
     args: Vec<String>,
-    worktree: Option<&Worktree>,
+    _worktree: Option<&Worktree>,
 ) -> Result<SlashCommandOutput, String> {
     match command.name.as_str() {
         "zingua" | "zingua-audit" => {
