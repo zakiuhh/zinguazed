@@ -6,6 +6,8 @@ authors = ["Zaki <zakiulhassan105@gmail.com>"]
 description = "Automated Multi-Language Translator & Localization Linter for the Zed editor"
 repository = "https://github.com/zakiuhh/zinguazed"
 
+[context_servers.zinguazed]
+
 [slash_commands.zingua]
 description = "Audit workspace localization files and report missing translation keys"
 requires_argument = false
